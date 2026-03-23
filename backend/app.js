@@ -18,8 +18,11 @@ app.get("/", (req, res) => {
 
 app.use(
   cors({
-    origin: [process.env.FRONTEND_URL],
-    method: ["GET", "POST", "DELETE", "PUT"],
+    origin: [
+      "http://localhost:5173",
+      process.env.FRONTEND_URL
+    ],
+    methods: ["GET", "POST", "DELETE", "PUT"],
     credentials: true,
   })
 );

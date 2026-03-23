@@ -25,7 +25,7 @@ const Register = () => {
     setLoading(true);
     try {
       const { data } = await axios.post(
-        "http://localhost:4000/api/v1/user/register",
+        "https://job-portal-application-v2-0.onrender.com/api/v1/user/register",
         { name, phone, email, role, password },
         {
           headers: {
